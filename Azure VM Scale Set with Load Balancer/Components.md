@@ -1,5 +1,5 @@
 | #	| Resource |	Purpose |	Key settings |
-| :-- | :-- | :-- |
+| :-- | :-- | :-- | :-- |
 | 1	| Resource Group	| Logical container for all resources, so everything can be deleted together	| Region set |
 | 2	| Virtual Network	| Private network for the project	| 10.0.0.0/16 (65,536 addresses) |
 | 3	| Subnet | Network segment that holds the VMSS instances	| 10.0.0.0/20 (4,096 addresses) |
