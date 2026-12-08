@@ -82,4 +82,4 @@
 - Limits: minimum 1, default 2, maximum 5
 - The scale set starts with 3 VMs. The default of 2 is a fallback used only when metrics aren't available
 - Why it matters: handles traffic spikes and saves cost when traffic is low
-- 
+  
