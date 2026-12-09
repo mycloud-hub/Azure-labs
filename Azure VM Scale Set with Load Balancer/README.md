@@ -6,7 +6,7 @@ A highly available, auto-scaling web tier on Azure, built in the Azure Portal an
 
 This project deploys a Virtual Machine Scale Set (VMSS) with 3 VMs behind a Public Standard Load Balancer. It provides:
 
-- HTTP access through the load balancer (HTTPS port 443 is allowed in the NSG; serving HTTPS requires a certificate)
+- HTTP access through the load balancer 
 - SSH access to individual VMs through inbound NAT rules
 - Outbound internet connectivity through a NAT Gateway
 - Automatic scaling based on CPU utilization
